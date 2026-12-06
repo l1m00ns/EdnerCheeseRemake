@@ -323,6 +323,6 @@ Built for **Ascent.wtf**. The storefront, status surface and design system are i
 
 MIT, as declared in `package.json`.
 
-<p align="center"><sub>Project version: <strong>v1.0.1</strong></sub></p>
+<p align="center"><sub>Project version: <strong>v1.0.1</strong> · <a href="https://github.com/l1m00ns/EdnerCheeseRemake/releases/tag/v1.0.1">Release notes</a></sub></p>
 
 <p align="center"><sub><a href="https://discord.gg/ascentud">Discord</a> · <a href="https://www.tiktok.com/@ascentwtf">TikTok</a> · <a href="https://www.youtube.com/@ascentwtf">YouTube</a> · <a href="https://github.com/l1m00ns/EdnerCheeseRemake">GitHub</a></sub></p>
