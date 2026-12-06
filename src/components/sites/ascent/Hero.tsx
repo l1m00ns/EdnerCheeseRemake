@@ -158,15 +158,18 @@ export function Hero() {
             Delivering premium enhancement tools to elevate your gameplay experience, all at competitive prices.
           </p>
 
-          <div className="ascent-hero-item flex flex-row items-center justify-center gap-4 pt-4" style={{ animationDelay: "400ms" }}>
-            <a href="#products">
-              <span className="hero-button-gradient shadow-lg hover:shadow-xl py-2 text-white hover:opacity-90 h-12 px-8 rounded-lg flex items-center justify-center gap-2 text-base font-semibold whitespace-nowrap transition-all active:scale-[0.98]">
+          <div
+            className="ascent-hero-item flex w-full max-w-md flex-col items-stretch justify-center gap-3 pt-4 sm:w-auto sm:max-w-none sm:flex-row sm:items-center sm:gap-4"
+            style={{ animationDelay: "400ms" }}
+          >
+            <a className="flex w-full sm:w-auto" href="#products">
+              <span className="hero-button-gradient shadow-lg hover:shadow-xl py-2 text-white hover:opacity-90 h-12 px-8 rounded-lg flex w-full items-center justify-center gap-2 text-base font-semibold whitespace-nowrap transition-all active:scale-[0.98] sm:w-auto">
                 <Package className="w-5 h-5" />
                 <span>Shop Now</span>
               </span>
             </a>
-            <a href={DISCORD} target="_blank" rel="noopener noreferrer">
-              <span className="bg-white/5 border border-white/10 hover:bg-white/5 text-white h-12 px-8 rounded-lg flex items-center justify-center gap-2 text-base font-semibold whitespace-nowrap transition-all active:scale-[0.98]">
+            <a className="flex w-full sm:w-auto" href={DISCORD} target="_blank" rel="noopener noreferrer">
+              <span className="bg-white/5 border border-white/10 hover:bg-white/5 text-white h-12 px-8 rounded-lg flex w-full items-center justify-center gap-2 text-base font-semibold whitespace-nowrap transition-all active:scale-[0.98] sm:w-auto">
                 <DiscordIcon className="w-5 h-5" />
                 <span>Join Community</span>
               </span>

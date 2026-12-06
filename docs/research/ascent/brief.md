@@ -6,7 +6,7 @@ Status: implemented December 2026.
 
 Ascent.wtf is a premium gaming-enhancement storefront. The visual language is dark, high-contrast and product-led: large game key art, tight typography, a single strong accent per theme, and restrained surfaces so product art stays dominant.
 
-The brand mark is code-native: a geometric **A** monogram carrying the active accent gradient, paired with the `ASCENT.WTF` wordmark. The `.WTF` suffix uses the secondary accent, which becomes gold in the Christmas theme. The mark is used in the shared header, footer and favicon set.
+The brand mark is code-native: a geometric **A** monogram with a fixed platinum finish, paired with the `ASCENT.WTF` wordmark. The `.WTF` suffix uses a fixed muted platinum tone, so the lockup stays identical across every seasonal theme. The mark is used in the shared header, footer and favicon set.
 
 Typography is Plus Jakarta Sans, served locally, with wide tracking on labels and tight tracking on display headings.
 
@@ -16,8 +16,8 @@ Themes are implemented as token sets in `src/app/ascent-theme.css`, switched by 
 
 | Token group | Role |
 | --- | --- |
-| `--accent-50…950` | Primary interactive accent, glows, gradients and active navigation |
-| `--accent-2-*` | Secondary brand accent (blue, gold or violet depending on theme) |
+| `--accent-50…950` | Primary interactive accent, glows, gradients and page-level active states |
+| `--accent-2-*` | Seasonal secondary accent for ambient light and supporting details |
 | `--surface-0…3` | Page, card, raised-card and border surfaces |
 | `--accent-*-rgb`, `--surface-*-rgb` | Channel triplets for alpha compositing in compiled utilities |
 
@@ -39,11 +39,11 @@ Blue-violet `#7c5cff` with blue `#4478ff`. Near-black blue surfaces, violet ambi
 
 ### Christmas — refined holiday red
 
-Crimson `#e11d48` with restrained gold `#e8b64b`. Surfaces shift to a deep wine tone rather than pure red, so the page stays premium instead of decorative. Gold is reserved for the wordmark suffix and small secondary details; red carries CTAs, active states and ambient light. Category and supporting art receive a red-family correction so seasonal assets sit inside the palette.
+Crimson `#e11d48` with restrained gold `#e8b64b`. Surfaces shift to a deep wine tone rather than pure red, so the page stays premium instead of decorative. Gold is reserved for small secondary details; the lockup and topbar stay fixed platinum. Red carries page CTAs, active states and ambient light. Category and supporting art receive a red-family correction so seasonal assets sit inside the palette.
 
 ### Halloween — pumpkin and violet
 
-Pumpkin orange `#f97316` with violet `#a855f7`. Orange drives the primary actions and glow; violet appears in the secondary ambient light and brand suffix. Surfaces move to a dark umber. The result is seasonal without relying on cartoon imagery.
+Pumpkin orange `#f97316` with violet `#a855f7`. Orange drives the page actions and glow; violet appears in the secondary ambient light and supporting details. Surfaces move to a dark umber. The result is seasonal without relying on cartoon imagery.
 
 Health colours on status pages (green operational, amber degraded, red outage) are deliberately independent of the accent so status semantics remain readable in every theme.
 
@@ -59,7 +59,7 @@ The promo/exit-intent offer has been removed. Customer panel, account store and 
 
 ### Shared chrome
 
-`Header.tsx` is the single topbar for the storefront and all inner pages. It carries five links (Store, Products, Status, Support, FAQ), an active state from the current path, search/cart actions, a Discord CTA and a mobile menu below 1120 px. It is 89 px tall on desktop and 81 px on mobile. Search and cart are interactive on the storefront and link to products on status/support/legal pages.
+`Header.tsx` is the single topbar for the storefront and all inner pages. It carries five links (Store, Products, Status, Support, FAQ), an active state from the current path, search/cart actions, a Discord CTA and a mobile menu below 1120 px. It is 89 px tall on desktop and 81 px on mobile. The glass background, active navigation state, cart badge and Discord CTA are a fixed neutral charcoal/platinum in every theme, so the topbar is visually identical across seasons. Search and cart are interactive on the storefront and link to products on status/support/legal pages.
 
 ### Status
 

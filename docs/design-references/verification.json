@@ -37,12 +37,15 @@
       "1440x1000": 0,
       "1024x900": 0,
       "390x844": 0,
+      "320x844": 0,
       "status390": 0,
       "support390": 0,
       "legal390": 0
     },
     "header": {
       "sharedComponent": "src/components/sites/ascent/Header.tsx",
+      "brand": "fixed platinum A monogram and fixed .WTF suffix",
+      "topbar": "fixed neutral charcoal/platinum treatment across every theme",
       "links": ["Store", "Products", "Status", "Support", "FAQ"],
       "heightDesktop": 89,
       "heightMobile": 81,

@@ -237,34 +237,41 @@ body {
   background-color: var(--surface-2);
 }
 
-/* Brand */
+/* Brand — the lockup stays platinum across every seasonal theme. */
 .ascent-brand {
   display: inline-flex;
   align-items: center;
-  gap: 0.55rem;
+  gap: 0.62rem;
   line-height: 1;
 }
 
 .ascent-brand-mark {
   flex: none;
-  filter: drop-shadow(0 0 16px rgb(var(--accent-500-rgb) / 0.28));
+  filter:
+    drop-shadow(0 5px 12px rgba(0, 0, 0, 0.42))
+    drop-shadow(0 0 10px rgba(255, 255, 255, 0.08));
 }
 
 .ascent-brand-word {
   font-family: "Plus Jakarta Sans", ui-sans-serif, system-ui, sans-serif;
   font-weight: 800;
-  letter-spacing: -0.05em;
+  letter-spacing: -0.055em;
   line-height: 1;
   color: #fff;
   white-space: nowrap;
 }
 
 .ascent-brand-tld {
-  margin-left: 0.05em;
-  color: var(--accent-2-500);
+  margin-left: 0.13em;
+  color: #c8c4d1;
+  font-size: 0.54em;
+  font-weight: 700;
+  letter-spacing: 0.02em;
+  vertical-align: 0.17em;
 }
 
 /* Theme switcher */
+
 .theme-switcher {
   position: relative;
 }
@@ -420,15 +427,5 @@ body {
   .theme-menu {
     transition: none;
     animation: none;
-  }
-}
-
-@media (max-width: 420px) {
-  .ascent-header .ascent-brand-word {
-    font-size: 1rem;
-  }
-
-  .ascent-header .ascent-brand-tld {
-    display: none;
   }
 }

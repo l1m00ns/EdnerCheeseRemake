@@ -1,12 +1,26 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
   <defs>
-    <linearGradient id="g" x1="7" y1="56" x2="57" y2="8" gradientUnits="userSpaceOnUse">
-      <stop stop-color="#6743ea"/>
-      <stop offset="1" stop-color="#957dff"/>
+    <linearGradient id="metal" x1="10" y1="57" x2="55" y2="8" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#6b677a"/>
+      <stop offset="0.26" stop-color="#aaa5b7"/>
+      <stop offset="0.5" stop-color="#f4f2f8"/>
+      <stop offset="0.7" stop-color="#c4bfd0"/>
+      <stop offset="1" stop-color="#807b8e"/>
+    </linearGradient>
+    <linearGradient id="shine" x1="32" y1="6" x2="32" y2="34" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#ffffff" stop-opacity="0.55"/>
+      <stop offset="1" stop-color="#ffffff" stop-opacity="0"/>
     </linearGradient>
   </defs>
-  <rect width="64" height="64" rx="15" fill="#05050c"/>
-  <rect x="1" y="1" width="62" height="62" rx="14" fill="none" stroke="#ffffff" stroke-opacity="0.09"/>
-  <path d="M32 9 57 55h-11.4L32 29.6 18.4 55H7L32 9Z" fill="url(#g)"/>
-  <path d="M22.8 40.4h18.4v5.4H22.8z" fill="#e6e1ff"/>
+  <rect width="64" height="64" rx="15" fill="#07070d"/>
+  <rect x="0.75" y="0.75" width="62.5" height="62.5" rx="14.25" fill="none" stroke="#ffffff" stroke-opacity="0.11"/>
+  <g transform="translate(8 8) scale(1.2)">
+    <path d="M20 2.35 38.3 37.65h-8.2L20 17.5 10.2 37.65H1.7L20 2.35Z" fill="url(#metal)"/>
+    <path d="M20 2.35 27.6 16.8 20 15.6 12.5 16.8 20 2.35Z" fill="url(#shine)"/>
+    <path d="M10.2 37.65 20 17.5v5.2L13.2 37.65h-3Z" fill="#ffffff" opacity="0.12"/>
+    <rect x="12.15" y="26.35" width="15.7" height="3.6" rx="1.05" fill="#fbfaff"/>
+    <rect x="12.15" y="26.35" width="15.7" height="1" rx="0.5" fill="#ffffff" opacity="0.95"/>
+    <rect x="12.15" y="29.2" width="15.7" height="0.75" rx="0.375" fill="#5d596b" opacity="0.42"/>
+    <path d="M20 2.35 38.3 37.65h-8.2L20 17.5 10.2 37.65H1.7L20 2.35Z" fill="none" stroke="#ffffff" stroke-opacity="0.22" stroke-width="0.6" stroke-linejoin="round"/>
+  </g>
 </svg>
