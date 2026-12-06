@@ -1,0 +1,434 @@
+/*
+ * Ascent theme tokens.
+ * Every branded color in the compiled storefront stylesheet resolves through
+ * these variables, so switching data-theme repaints the whole storefront.
+ */
+
+:root,
+html[data-theme="aurora"] {
+  --bg: #05050c;
+  --bg-rgb: 5 5 12;
+  --surface-1: #0a0916;
+  --surface-2: #0d0b1c;
+  --surface-raised: #111024;
+  --surface-3: #171528;
+  --surface-1-rgb: 10 9 22;
+  --surface-2-rgb: 13 11 28;
+  --surface-raised-rgb: 17 16 36;
+  --surface-3-rgb: 23 21 40;
+
+  --accent-50: #f2f0ff;
+  --accent-100: #e6e1ff;
+  --accent-200: #cfc6ff;
+  --accent-300: #b2a3ff;
+  --accent-400: #957dff;
+  --accent-500: #7c5cff;
+  --accent-600: #6743ea;
+  --accent-700: #5532c8;
+  --accent-800: #452aa3;
+  --accent-900: #382582;
+  --accent-950: #21154f;
+
+  --accent-50-rgb: 242 240 255;
+  --accent-100-rgb: 230 225 255;
+  --accent-200-rgb: 207 198 255;
+  --accent-300-rgb: 178 163 255;
+  --accent-400-rgb: 149 125 255;
+  --accent-500-rgb: 124 92 255;
+  --accent-600-rgb: 103 67 234;
+  --accent-700-rgb: 85 50 200;
+  --accent-800-rgb: 69 42 163;
+  --accent-900-rgb: 56 37 130;
+  --accent-950-rgb: 33 21 79;
+
+  --accent-2-300: #7fa6ff;
+  --accent-2-400: #5b8cff;
+  --accent-2-500: #4478ff;
+  --accent-2-600: #2f5fe0;
+  --accent-2-500-rgb: 68 120 255;
+
+  --glow-a-rgb: 124 92 255;
+  --glow-b-rgb: 68 120 255;
+
+  --background: 250 42% 3.4%;
+  --foreground: 210 40% 98%;
+  --card: 250 30% 6%;
+  --card-foreground: 210 40% 98%;
+  --popover: 250 30% 6%;
+  --popover-foreground: 210 40% 98%;
+  --primary: 252 100% 68%;
+  --primary-foreground: 250 55% 6%;
+  --secondary: 250 22% 14%;
+  --secondary-foreground: 210 40% 98%;
+  --muted: 250 22% 14%;
+  --muted-foreground: 218 15% 66%;
+  --accent: 250 22% 14%;
+  --accent-foreground: 210 40% 98%;
+  --destructive: 0 62.8% 40%;
+  --destructive-foreground: 210 40% 98%;
+  --border: 250 22% 17%;
+  --input: 250 22% 17%;
+  --ring: 252 100% 68%;
+}
+
+html[data-theme="christmas"] {
+  --bg: #080408;
+  --bg-rgb: 8 4 8;
+  --surface-1: #12080b;
+  --surface-2: #170a0e;
+  --surface-raised: #1c0d12;
+  --surface-3: #241016;
+  --surface-1-rgb: 18 8 11;
+  --surface-2-rgb: 23 10 14;
+  --surface-raised-rgb: 28 13 18;
+  --surface-3-rgb: 36 16 22;
+
+  --accent-50: #fff1f2;
+  --accent-100: #ffe4e6;
+  --accent-200: #fecdd3;
+  --accent-300: #fda4af;
+  --accent-400: #fb7185;
+  --accent-500: #e11d48;
+  --accent-600: #be123c;
+  --accent-700: #9f1239;
+  --accent-800: #881337;
+  --accent-900: #4c0519;
+  --accent-950: #2b020d;
+
+  --accent-50-rgb: 255 241 242;
+  --accent-100-rgb: 255 228 230;
+  --accent-200-rgb: 254 205 211;
+  --accent-300-rgb: 253 164 175;
+  --accent-400-rgb: 251 113 133;
+  --accent-500-rgb: 225 29 72;
+  --accent-600-rgb: 190 18 60;
+  --accent-700-rgb: 159 18 57;
+  --accent-800-rgb: 136 19 55;
+  --accent-900-rgb: 76 5 25;
+  --accent-950-rgb: 43 2 13;
+
+  --accent-2-300: #f8dc9a;
+  --accent-2-400: #f3cf7b;
+  --accent-2-500: #e8b64b;
+  --accent-2-600: #c9962f;
+  --accent-2-500-rgb: 232 182 75;
+
+  --glow-a-rgb: 225 29 72;
+  --glow-b-rgb: 232 182 75;
+
+  --background: 348 40% 3%;
+  --foreground: 30 30% 97%;
+  --card: 348 28% 5.5%;
+  --card-foreground: 30 30% 97%;
+  --popover: 348 28% 5.5%;
+  --popover-foreground: 30 30% 97%;
+  --primary: 347 77% 50%;
+  --primary-foreground: 0 0% 100%;
+  --secondary: 348 22% 12%;
+  --secondary-foreground: 30 30% 97%;
+  --muted: 348 22% 12%;
+  --muted-foreground: 20 12% 68%;
+  --accent: 348 22% 12%;
+  --accent-foreground: 30 30% 97%;
+  --destructive: 0 62.8% 40%;
+  --destructive-foreground: 0 0% 100%;
+  --border: 348 22% 16%;
+  --input: 348 22% 16%;
+  --ring: 347 77% 50%;
+}
+
+html[data-theme="halloween"] {
+  --bg: #070403;
+  --bg-rgb: 7 4 3;
+  --surface-1: #130c06;
+  --surface-2: #181006;
+  --surface-raised: #1e1408;
+  --surface-3: #26190b;
+  --surface-1-rgb: 19 12 6;
+  --surface-2-rgb: 24 16 6;
+  --surface-raised-rgb: 30 20 8;
+  --surface-3-rgb: 38 25 11;
+
+  --accent-50: #fff7ed;
+  --accent-100: #ffedd5;
+  --accent-200: #fed7aa;
+  --accent-300: #fdba74;
+  --accent-400: #fb923c;
+  --accent-500: #f97316;
+  --accent-600: #ea580c;
+  --accent-700: #c2410c;
+  --accent-800: #9a3412;
+  --accent-900: #7c2d12;
+  --accent-950: #431407;
+
+  --accent-50-rgb: 255 247 237;
+  --accent-100-rgb: 255 237 213;
+  --accent-200-rgb: 254 215 170;
+  --accent-300-rgb: 253 186 116;
+  --accent-400-rgb: 251 146 60;
+  --accent-500-rgb: 249 115 22;
+  --accent-600-rgb: 234 88 12;
+  --accent-700-rgb: 194 65 12;
+  --accent-800-rgb: 154 52 18;
+  --accent-900-rgb: 124 45 18;
+  --accent-950-rgb: 67 20 7;
+
+  --accent-2-300: #d8b4fe;
+  --accent-2-400: #c084fc;
+  --accent-2-500: #a855f7;
+  --accent-2-600: #9333ea;
+  --accent-2-500-rgb: 168 85 247;
+
+  --glow-a-rgb: 249 115 22;
+  --glow-b-rgb: 168 85 247;
+
+  --background: 24 45% 2.6%;
+  --foreground: 30 30% 97%;
+  --card: 26 32% 5%;
+  --card-foreground: 30 30% 97%;
+  --popover: 26 32% 5%;
+  --popover-foreground: 30 30% 97%;
+  --primary: 25 95% 53%;
+  --primary-foreground: 20 60% 5%;
+  --secondary: 26 24% 11%;
+  --secondary-foreground: 30 30% 97%;
+  --muted: 26 24% 11%;
+  --muted-foreground: 28 14% 66%;
+  --accent: 26 24% 11%;
+  --accent-foreground: 30 30% 97%;
+  --destructive: 0 62.8% 40%;
+  --destructive-foreground: 0 0% 100%;
+  --border: 26 24% 15%;
+  --input: 26 24% 15%;
+  --ring: 25 95% 53%;
+}
+
+html {
+  background-color: var(--bg);
+}
+
+body {
+  background-color: var(--bg);
+  color: hsl(var(--foreground));
+  transition: background-color 0.35s ease;
+}
+
+::-webkit-scrollbar {
+  width: 10px;
+  height: 10px;
+}
+
+::-webkit-scrollbar-track {
+  background: var(--bg);
+}
+
+::-webkit-scrollbar-thumb {
+  border-radius: 9999px;
+  border: 3px solid var(--bg);
+  background: color-mix(in srgb, var(--accent-500) 55%, var(--surface-3));
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: var(--accent-500);
+}
+
+/* Utility used by the quick-view panel whose class is not in the source bundle. */
+[class~="bg-[#0a1120]"] {
+  background-color: var(--surface-2);
+}
+
+/* Brand */
+.ascent-brand {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.55rem;
+  line-height: 1;
+}
+
+.ascent-brand-mark {
+  flex: none;
+  filter: drop-shadow(0 0 16px rgb(var(--accent-500-rgb) / 0.28));
+}
+
+.ascent-brand-word {
+  font-family: "Plus Jakarta Sans", ui-sans-serif, system-ui, sans-serif;
+  font-weight: 800;
+  letter-spacing: -0.05em;
+  line-height: 1;
+  color: #fff;
+  white-space: nowrap;
+}
+
+.ascent-brand-tld {
+  margin-left: 0.05em;
+  color: var(--accent-2-500);
+}
+
+/* Theme switcher */
+.theme-switcher {
+  position: relative;
+}
+
+.theme-trigger {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 2.25rem;
+  height: 2.25rem;
+  border-radius: 9999px;
+  color: #9ca3af;
+  transition:
+    color 0.2s ease,
+    background-color 0.2s ease;
+}
+
+.theme-trigger:hover,
+.theme-trigger[aria-expanded="true"] {
+  color: #fff;
+  background: rgba(255, 255, 255, 0.09);
+}
+
+.theme-trigger:focus-visible {
+  outline: 2px solid var(--accent-400);
+  outline-offset: 2px;
+}
+
+.theme-menu {
+  position: absolute;
+  top: calc(100% + 0.7rem);
+  right: 0;
+  z-index: 80;
+  width: 17.5rem;
+  padding: 0.45rem;
+  border-radius: 1rem;
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  background: var(--surface-2);
+  box-shadow: 0 30px 80px rgba(0, 0, 0, 0.65);
+  animation: ascent-theme-menu-in 0.18s ease both;
+}
+
+@keyframes ascent-theme-menu-in {
+  from {
+    opacity: 0;
+    transform: translateY(-6px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.theme-menu-head {
+  display: flex;
+  flex-direction: column;
+  gap: 0.15rem;
+  padding: 0.5rem 0.65rem 0.55rem;
+}
+
+.theme-menu-head span {
+  color: #6b7280;
+  font-size: 0.63rem;
+  font-weight: 700;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+}
+
+.theme-menu-head small {
+  color: #4b5563;
+  font-size: 0.65rem;
+}
+
+.theme-option {
+  display: flex;
+  align-items: center;
+  gap: 0.65rem;
+  width: 100%;
+  border-radius: 0.7rem;
+  padding: 0.62rem 0.65rem;
+  text-align: left;
+  color: #d1d5db;
+  transition: 0.18s ease;
+}
+
+.theme-option:hover {
+  background: rgba(255, 255, 255, 0.05);
+}
+
+.theme-option[aria-checked="true"] {
+  background: rgb(var(--accent-500-rgb) / 0.1);
+  color: #fff;
+}
+
+.theme-option:focus-visible {
+  outline: 2px solid var(--accent-400);
+  outline-offset: -2px;
+}
+
+.theme-swatch {
+  width: 1.55rem;
+  height: 1.55rem;
+  flex: none;
+  border-radius: 0.55rem;
+  border: 1px solid rgba(255, 255, 255, 0.18);
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.25);
+}
+
+.theme-swatch--aurora {
+  background: linear-gradient(135deg, #7c5cff, #4478ff);
+}
+
+.theme-swatch--christmas {
+  background: linear-gradient(135deg, #e11d48 40%, #e8b64b);
+}
+
+.theme-swatch--halloween {
+  background: linear-gradient(135deg, #f97316, #a855f7);
+}
+
+.theme-option-copy {
+  display: flex;
+  min-width: 0;
+  flex: 1;
+  flex-direction: column;
+  gap: 0.1rem;
+}
+
+.theme-option-label {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.35rem;
+  font-size: 0.82rem;
+  font-weight: 600;
+}
+
+.theme-option-label svg {
+  opacity: 0.55;
+}
+
+.theme-option-description {
+  color: #6b7280;
+  font-size: 0.68rem;
+}
+
+.theme-option-check {
+  flex: none;
+  color: var(--accent-400);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  body,
+  .theme-menu {
+    transition: none;
+    animation: none;
+  }
+}
+
+@media (max-width: 420px) {
+  .ascent-header .ascent-brand-word {
+    font-size: 1rem;
+  }
+
+  .ascent-header .ascent-brand-tld {
+    display: none;
+  }
+}

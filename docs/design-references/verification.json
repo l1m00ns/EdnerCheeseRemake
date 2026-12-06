@@ -1,0 +1,141 @@
+{
+  "project": "Ascent.wtf",
+  "verifiedAt": "2026-12-06",
+  "stack": {
+    "framework": "Next.js 16.4.6 (App Router)",
+    "react": "19.3.1",
+    "language": "TypeScript 5 (strict)",
+    "styling": "Tailwind CSS 4 compiled sheet + hand-authored theme layers"
+  },
+  "commands": {
+    "lint": {
+      "command": "npm run lint",
+      "status": "pass",
+      "errors": 0,
+      "warnings": 0
+    },
+    "typecheck": {
+      "command": "npm run typecheck",
+      "status": "pass",
+      "errors": 0
+    },
+    "build": {
+      "command": "npm run build",
+      "status": "pass",
+      "staticOutputs": 8
+    },
+    "check": {
+      "command": "npm run check",
+      "status": "pass",
+      "exitCode": 0
+    }
+  },
+  "browser": {
+    "engine": "Chrome headless via CDP",
+    "consoleErrors": 0,
+    "horizontalOverflow": {
+      "1440x1000": 0,
+      "1024x900": 0,
+      "390x844": 0,
+      "status390": 0,
+      "support390": 0,
+      "legal390": 0
+    },
+    "header": {
+      "sharedComponent": "src/components/sites/ascent/Header.tsx",
+      "links": ["Store", "Products", "Status", "Support", "FAQ"],
+      "heightDesktop": 89,
+      "heightMobile": 81,
+      "1440": "full navigation visible",
+      "1024": "compact icon header, menu trigger visible",
+      "390": "mobile icon header and menu",
+      "discord": "https://discord.gg/ascentud"
+    },
+    "storefront": {
+      "products": 9,
+      "categories": 8,
+      "productColumns": 3,
+      "promoPopup": 0,
+      "themeSwitchers": 0,
+      "brokenImages": 0,
+      "filters": {
+        "rob-run": 2,
+        "fortnite": 1,
+        "arc-raiders": 1,
+        "fivem": 1,
+        "rainbow-six-siege": 1,
+        "rust": 1,
+        "call-of-duty": 1,
+        "escape-from-tarkov": 1
+      },
+      "queryFilter": "?game=rust returns 1 product and 'Rust products' heading"
+    },
+    "status": {
+      "route": "/status",
+      "services": 13,
+      "historyDays": 90,
+      "summaryBars": 90,
+      "serviceBars": 90,
+      "productLogos": 9,
+      "subpageLinks": 0,
+      "legacyRedirects": {
+        "/status/cheats": "/status",
+        "/status/spoofers": "/status"
+      },
+      "heading": "One status. Every product."
+    },
+    "themes": {
+      "mode": "automatic by local date",
+      "switcher": false,
+      "windows": {
+        "christmas": "December 1 – January 2",
+        "halloween": "October 1 – November 2",
+        "aurora": "all other dates"
+      },
+      "appliedAccents": {
+        "aurora": "#7c5cff",
+        "christmas": "#e11d48",
+        "halloween": "#f97316"
+      },
+      "verified": ["christmas (current date)", "halloween (simulated date)", "aurora (simulated date)"]
+    },
+    "interactions": {
+      "productDialog": "pass",
+      "addToCart": "pass",
+      "cartDialog": "pass",
+      "searchRust": "pass",
+      "faq": "pass",
+      "cookieDismissal": "pass",
+      "mobileMenu": "pass"
+    }
+  },
+  "routes": [
+    "/",
+    "/status",
+    "/support",
+    "/legal/terms",
+    "/legal/privacy",
+    "/legal/refunds",
+    "/_not-found"
+  ],
+  "captures": [
+    "docs/design-references/ascent/home-seasonal.png",
+    "docs/design-references/ascent/home-seasonal-full.png",
+    "docs/design-references/ascent/home-1024.png",
+    "docs/design-references/ascent/home-mobile-seasonal.png",
+    "docs/design-references/ascent/mobile-menu-seasonal.png",
+    "docs/design-references/ascent/status-seasonal.png",
+    "docs/design-references/ascent/status-seasonal-full.png",
+    "docs/design-references/ascent/status-mobile-seasonal.png",
+    "docs/design-references/ascent/support-seasonal.png",
+    "docs/design-references/ascent/legal-terms-seasonal.png",
+    "docs/design-references/ascent/theme-halloween.png",
+    "docs/design-references/ascent/theme-aurora.png"
+  ],
+  "notes": [
+    "Status history, incidents and maintenance entries are deterministic demo data in src/lib/status.ts.",
+    "Checkout is a front-end simulation; no payment or order backend is connected.",
+    "Customer panel, account store and community links open Discord (ascentud).",
+    "Legal content is a template and has not been reviewed by counsel."
+  ]
+}
