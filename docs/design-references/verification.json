@@ -1,5 +1,6 @@
 {
   "project": "Ascent.wtf",
+  "version": "1.0.1",
   "verifiedAt": "2026-12-06",
   "stack": {
     "framework": "Next.js 16.4.6 (App Router)",

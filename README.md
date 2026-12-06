@@ -15,6 +15,7 @@
 <img alt="TypeScript 5" src="https://img.shields.io/badge/TypeScript-5-3178C6?style=flat-square&amp;logo=typescript&amp;logoColor=white" />
 <img alt="Tailwind CSS 4" src="https://img.shields.io/badge/Tailwind_CSS-4-06B6D4?style=flat-square&amp;logo=tailwindcss&amp;logoColor=white" />
 <br />
+<img alt="Version 1.0.1" src="https://img.shields.io/badge/version-1.0.1-E11D48?style=flat-square" />
 <img alt="Node.js 24+" src="https://img.shields.io/badge/Node.js-24+-339933?style=flat-square&amp;logo=nodedotjs&amp;logoColor=white" />
 <img alt="13 status services" src="https://img.shields.io/badge/status_services-13-22C55E?style=flat-square" />
 <img alt="90-day uptime history" src="https://img.shields.io/badge/uptime_history-90_days-0EA5E9?style=flat-square" />
@@ -321,5 +322,7 @@ Built for **Ascent.wtf**. The storefront, status surface and design system are i
 ## License
 
 MIT, as declared in `package.json`.
+
+<p align="center"><sub>Project version: <strong>v1.0.1</strong></sub></p>
 
 <p align="center"><sub><a href="https://discord.gg/ascentud">Discord</a> · <a href="https://www.tiktok.com/@ascentwtf">TikTok</a> · <a href="https://www.youtube.com/@ascentwtf">YouTube</a> · <a href="https://github.com/l1m00ns/EdnerCheeseRemake">GitHub</a></sub></p>
